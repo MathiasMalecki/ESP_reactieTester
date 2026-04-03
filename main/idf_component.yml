@@ -1,0 +1,26 @@
+dependencies:
+  idf: ">=5.0"
+
+  My_ADC:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myADC"
+
+  My_DAC:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myDAC"
+
+  My_GPIO:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myGPIO"
+
+  My_timer:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myGPTimer"
+
+  My_PWM:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myPWM"
+
+  My_UART:
+    git: "https://github.com/KNaelaerts/ESP32_Periferie.git"
+    path: "components/myUART"

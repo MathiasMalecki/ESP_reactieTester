@@ -1,0 +1,64 @@
+dependencies:
+  My_ADC:
+    component_hash: 7b9c99727d5023ea65ebec5d771e739d6ea467e87d1f4faaa9ad3d10c124bd5a
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myADC
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  My_DAC:
+    component_hash: 59ee5c59c00b8e0ad4055b69f00e2bffe86dc50b1c27e87fa7bbfbca2982fe96
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myDAC
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  My_GPIO:
+    component_hash: 6e9caf0ea609a17e939511db326c103bd5febeaca93f33458b9d9cced5b11d4b
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myGPIO
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  My_PWM:
+    component_hash: 10fe464726f63938cd7441166d6f812bf4363e145ce021f553536b2778f72782
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myPWM
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  My_UART:
+    component_hash: dc639225350069227544c7eaeabda6715a352042eb0608d5e7afdac4965b7e0c
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myUART
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  My_timer:
+    component_hash: a35b0f948991212bcce2ce34c60e0b4767774e9cb89b16d2ce9a7f8be5a5ede0
+    dependencies: []
+    source:
+      git: https://github.com/KNaelaerts/ESP32_Periferie.git
+      path: components/myGPTimer
+      type: git
+    version: a1623523337cabfc1783a4fe8213e07b7b3ea8f5
+  idf:
+    source:
+      type: idf
+    version: 5.5.2
+direct_dependencies:
+- My_ADC
+- My_DAC
+- My_GPIO
+- My_PWM
+- My_UART
+- My_timer
+- idf
+manifest_hash: 0cb94f3cb677c2e3e5e1aaba0dc2a8c1e43e4ca427d71fbfc4943428a76c4290
+target: esp32
+version: 2.0.0
